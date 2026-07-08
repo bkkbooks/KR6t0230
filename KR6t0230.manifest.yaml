@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0230/v1
+canonical_location: https://kanripo.org/bkk/KR6t0230/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0230_001.yaml, hash: 'sha256:6449571290d7544bff9b2693dcd4921f9523f3183b455b6f1c49c20a2a84b80e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0230_001.markers.yaml, hash: 'sha256:55f3fab3c89765fc39959ccb116a2344c507e758a120e6faa10abf298e03070d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2781
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0230_T_001-0050a24.h.1
+    span:
+    - body
+    - 0
+    - 2781
+  label: 祕密莊嚴不二義章
+  type: section
+  level: 2
+metadata:
+  title: 祕密莊嚴不二義章
+  identifiers:
+    krp: KR6t0230
+    canon: T
+    vol: '79'
+    'no': '2524'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0230.xml
+  edition:
+    short: bkk
+hash: sha256:2d6c4a78a42e49488150e3db4d0382477a29139e1e7714eddf8d3756ff06d40e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
